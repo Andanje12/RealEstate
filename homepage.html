@@ -1,0 +1,324 @@
+    <!DOCTYPE html><html class="light" lang="en"><head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Shoreline Retreats | Modern Coastal Living</title>
+    <script src="homepage.js"></script>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Noto+Serif:wght@500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="homepage.css">
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden">
+<!-- TopAppBar Component -->
+<header class="bg-surface/80 dark:bg-surface-container/80 backdrop-blur-md shadow-sm shadow-primary/10 docked full-width top-0 sticky z-50">
+<div class="flex justify-between items-center w-full px-margin-page py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-headline-md" data-icon="waves">waves</span>
+<span class="text-headline-md font-headline-md font-bold tracking-tight text-primary dark:text-primary-fixed-dim">Shoreline</span>
+</div>
+<nav class="hidden md:flex items-center gap-gutter-grid">
+<a class="text-primary dark:text-inverse-primary border-b-2 border-primary text-label-sm font-label-sm ripple-underline" href="#home">Home</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-300 text-label-sm font-label-sm ripple-underline" href="products.html">Products</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-300 text-label-sm font-label-sm ripple-underline" href="#about-us">About Us</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-300 text-label-sm font-label-sm ripple-underline" href="#contact-us">Contact Us</a>
+<div class="h-10 w-10 rounded-full bg-surface-container-highest flex items-center justify-center overflow-hidden border border-outline-variant/30">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="A professional and friendly headshot of a person for a user profile avatar. The lighting is soft and natural, emphasizing a clean and approachable look. The background is a minimalist, out-of-focus interior with soft coastal tones of sand and white, fitting the modern coastal brand aesthetic. The overall mood is welcoming and trustworthy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZHRlFK5NBAjY43cKIPPW25KrfPrqAE-pclfHTkdC2VV3lvjuib0xF61PUT6mOo_XF-rJmG8dvDOsz-xoT5qh2_ruBoyPoDOqxJLmTyiUyp6JsdlR0wJ8Qr41tyEdK6KlAVBz6Z_oS-AMSc_kesCc_WGRpQjAv365Xh-3FsCcwVoE_bpANUGkhZJq24DIWeV3OyCi4Djj3Z1KfAY6tjZf3r7xteBMaIV2Xs5whbQj0gwowr7ts93q_h4xvd3DcDcR_h7namnH6Jo0w">
+</div>
+</nav>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main>
+<!-- Home Section -->
+<section id="home" class="relative min-h-[795px] flex flex-col justify-center items-center px-margin-page pt-stack-lg scroll-mt-24">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A breathtaking wide shot of a luxury modern coastal villa situated right on the edge of a serene turquoise ocean. The architecture features clean white lines, expansive glass walls, and organic wood accents. The lighting is the golden hour of sunset, casting a warm, aspirational glow over the scene. The atmosphere is peaceful, luxurious, and evokes a high-end editorial travel magazine style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBYQnDUgqvLyXP5KajXZ52JWkGUkGrBZ7nXHSg3U86oNjX5QsTTevByrH30N2KH2aLq6XkAZ3wMbI1hFqqLkhHn3F5hNlRZkkRNy0nGvPSfNB4eb25obxvWFSBOWEu30S5cO1pqGviy4jkvqGcOwjxuYwuhqZGvOSOp1_x3w74ES7l2yIaSyWfuw0yfbogxj5Itgds9YUYCF-XDYtupB-1pOBa0kksFFSb0vDfFIZGQW_gRltGXwFREppcku5OOLNWAq_rT76Ui3sP">
+<div class="absolute inset-0 bg-gradient-to-b from-surface/20 via-surface/10 to-surface"></div>
+</div>
+<div class="relative z-10 text-center max-w-4xl mx-auto space-y-stack-md">
+<h1 class="font-display-xl text-display-xl text-on-surface">Find your next home by the sea.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    Curated luxury retreats for the discerning traveler. Experience the serenity of coastal living in hand-picked homes across the world's most beautiful shores.
+                </p>
+<!-- Search Bar -->
+<div class="bg-surface/90 backdrop-blur-xl p-4 rounded-xl shadow-lg shadow-primary/5 border border-outline-variant/30 flex flex-col md:flex-row gap-4 w-full max-w-3xl mx-auto transition-all duration-300 hover:shadow-xl">
+<div class="flex-1 flex items-center gap-3 px-4 border-b md:border-b-0 md:border-r border-outline-variant/30 py-2">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+<div class="text-left">
+<label class="block text-[10px] uppercase tracking-widest font-bold text-on-surface-variant/70">Location</label>
+<input class="bg-transparent border-none p-0 focus:ring-0 text-on-surface font-semibold placeholder:text-outline-variant w-full" placeholder="Where are you going?" type="text">
+</div>
+</div>
+<div class="flex-1 flex items-center gap-3 px-4 border-b md:border-b-0 md:border-r border-outline-variant/30 py-2">
+<span class="material-symbols-outlined text-primary" data-icon="calendar_today">calendar_today</span>
+<div class="text-left">
+<label class="block text-[10px] uppercase tracking-widest font-bold text-on-surface-variant/70">Dates</label>
+<input class="bg-transparent border-none p-0 focus:ring-0 text-on-surface font-semibold placeholder:text-outline-variant w-full" placeholder="Add dates" type="text">
+</div>
+</div>
+<div class="flex-1 flex items-center gap-3 px-4 py-2">
+<span class="material-symbols-outlined text-primary" data-icon="group">group</span>
+<div class="text-left">
+<label class="block text-[10px] uppercase tracking-widest font-bold text-on-surface-variant/70">Guests</label>
+<input class="bg-transparent border-none p-0 focus:ring-0 text-on-surface font-semibold placeholder:text-outline-variant w-full" placeholder="Add guests" type="text">
+</div>
+</div>
+<button class="bg-primary text-on-primary px-8 py-4 rounded-lg font-bold transition-all duration-300 hover:bg-primary-container active:scale-95 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="search">search</span>
+                        Search
+                    </button>
+</div>
+</div>
+</section>
+<!-- Featured Listings Bento Grid -->
+<section class="py-stack-lg px-margin-page max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-stack-md">
+<div class="space-y-2">
+<span class="text-primary font-bold tracking-widest uppercase text-[12px]">Curated Collections</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Featured Coastal Homes</h2>
+</div>
+<a class="text-primary font-bold flex items-center gap-2 group transition-all duration-300" href="products.html">
+                    View all listings
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-grid">
+<!-- Main Feature Card -->
+<div class="md:col-span-8 group cursor-pointer overflow-hidden rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-xl transition-all duration-500">
+<div class="aspect-[16/9] overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A stunning high-end beach cottage with weathered wood siding and large panoramic windows overlooking a private white-sand beach. The lighting is crisp and bright daylight, emphasizing the clean textures and airy atmosphere. The house is surrounded by sea grass and soft dunes under a clear blue sky, perfectly capturing a serene and luxurious modern coastal vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_iaGqAWXZQorPGSjwvSB1maJu7LUUmeSkJqg3xIFD93OQVYWTkEBbcgPHjk43L2B-SLdKIyF3TvouedOvD5ZcbHM7DDybk81SrQ8_BrDAfoNSlCB2sEH7vCsJhiapIMpO3hX9N5fpuqSeVJlBO5c6Xp72mcrl7lC0v3vTxIxu19O49eOSWxqEIy8R9FGqTngwF8vdksYGTBYbO-89v84aBYwSDev7m6YAYFb39G3SjZ18GTWmNp47BEUg2olSDkJe2VHanE7p0B2Z">
+<div class="absolute top-4 left-4">
+<span class="bg-surface/90 backdrop-blur-md px-3 py-1 rounded-full text-label-sm font-label-sm text-primary">Rare Find</span>
+</div>
+<button class="absolute top-4 right-4 h-10 w-10 bg-surface/90 backdrop-blur-md rounded-full flex items-center justify-center text-primary hover:text-error transition-colors">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="p-6 flex justify-between items-start">
+<div class="space-y-2">
+<h3 class="font-headline-md text-headline-md">The Azure Sanctuary</h3>
+<p class="text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                                Malibu, California
+                            </p>
+<div class="flex gap-4 pt-2">
+<span class="bg-secondary-container/50 text-on-secondary-container px-2 py-1 rounded text-[12px] font-bold">4 Guests</span>
+<span class="bg-secondary-container/50 text-on-secondary-container px-2 py-1 rounded text-[12px] font-bold">2 Bedrooms</span>
+<span class="bg-secondary-container/50 text-on-secondary-container px-2 py-1 rounded text-[12px] font-bold">Beachfront</span>
+</div>
+</div>
+<div class="text-right">
+<p class="text-headline-md font-bold text-primary">KSh 1500<span class="text-label-sm font-normal text-on-surface-variant">/night</span></p>
+<div class="flex items-center justify-end gap-1 text-primary mt-1">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-label-sm">4.9 (128 reviews)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Side Card 1 -->
+<div class="md:col-span-4 group cursor-pointer overflow-hidden rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-xl transition-all duration-500">
+<div class="aspect-square overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A minimalist, modern pool deck at a coastal retreat during the blue hour of twilight. The infinity pool seamlessly merges with the ocean horizon. Sleek, comfortable lounge chairs are arranged neatly. The lighting is soft and integrated into the deck, creating a calm, high-end, and sophisticated atmosphere with a palette of deep blues and cool whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOrn2O4j697LHn_2iUGYgILPJHCAcjHAFGMhxDhbVPKCjPsDKXBZH2EdPCxgC7hbqXlhZxXkcHwZOxxL5QFpmxTAUwAWqjRgl0qT2V6qJ4iSozISA3w2j2QPU1tnazhJ0FnkN_ZIo-E-6t6VspTt1eJmCelKvQ_sxVojd1yjaMwCqTGC0T1VeQr3C0Ds25jFXtZynVZO2VIZTvgcFoWDJlt8q4KjGjiUVEdNqTlV0wYjlBMNFie8q_UQcbF_C7bTmvOaLq7g91QgW-">
+<button class="absolute top-4 right-4 h-10 w-10 bg-surface/90 backdrop-blur-md rounded-full flex items-center justify-center text-primary hover:text-error transition-colors">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-headline-md">Seaglass Villa</h3>
+<p class="text-on-surface-variant flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                            Santorini, Greece
+                        </p>
+<div class="mt-4 flex justify-between items-center">
+<p class="text-body-lg font-bold text-primary">KSh 1,200<span class="text-label-sm font-normal text-on-surface-variant">/night</span></p>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-label-sm">5.0</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Row Small Cards -->
+<div class="md:col-span-4 group cursor-pointer overflow-hidden rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-xl transition-all duration-500">
+<div class="aspect-[4/3] overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="The interior of a bright, modern coastal living room with expansive glass doors opening to a balcony with sea views. The furniture is made of light-toned wood and white linens, complemented by subtle sandy-beige accents. The lighting is bright and natural, flooding the space with warmth. The overall aesthetic is clean, airy, and high-end editorial." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9cuPhJIwDdO9kFVFZWvYrfvx-wRg5EESSLAtYoKgGPgOWxFkAMp0GiHzO9Fi8yLb7F3MbQzos-JZf5jEhZInFqeoavd-Kj2JGgmKi5YNM2nKssN-3Wp58aqgjSA9wZqFW2eqAVwDEWJNlog59IfY38RTZhiLImwtRi4-4xrfhJZYjUU1p53wbvx6pmwutqrFUDwxYtJpz9eP1ThLI7bbJqdb_0g697C_9x9xceQXPATeTvM0HiVE0Xyz_ILAatfLVZr_nF8ixH35p">
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-headline-md">Mistral Suite</h3>
+<p class="text-on-surface-variant flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                            Amalfi Coast, Italy
+                        </p>
+<p class="mt-4 text-body-lg font-bold text-primary">KSh 450<span class="text-label-sm font-normal text-on-surface-variant">/night</span></p>
+</div>
+</div>
+<div class="md:col-span-4 group cursor-pointer overflow-hidden rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-xl transition-all duration-500">
+<div class="aspect-[4/3] overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A rustic yet refined log cabin on a rugged coastal cliffside. The cabin has large modern windows that frame the crashing waves below. The setting is dramatic and atmospheric, with a misty morning light that highlights the deep greys of the rocks and the rich browns of the wood. The style is adventurous yet comfortably high-end." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWsqFt28urPzoxIbsBqk-2U9ar0s063xMXmwiVcs48psbWxI3KRsmGRI3AdVCQTewoHlmntvtY3Q1T_1g1Aru_UiT4z7f_hjynO-gSzPe5pwbhE9rLmJNEXWynB7vhnAx5wruVO2Ju8nD0lGnZXGwTcjM9_-1Y2J5M7fO_gqEvx8nsdJSnopVi_U6bngMx4tv4ZR8aK1NPnj4RW93Eioj6zIYYQX3uUqh8V5v___R0Sl1OUj2IdA7REfrAAPYfWpqIozddBb7DDOYM">
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-headline-md">Cliffside Cabin</h3>
+<p class="text-on-surface-variant flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                            Big Sur, California
+                        </p>
+<p class="mt-4 text-body-lg font-bold text-primary">KSh 620<span class="text-label-sm font-normal text-on-surface-variant">/night</span></p>
+</div>
+</div>
+<div class="md:col-span-4 group cursor-pointer overflow-hidden rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-xl transition-all duration-500">
+<div class="aspect-[4/3] overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A modern tropical villa bedroom with a private deck overlooking a calm lagoon. The decor uses natural textures like rattan and woven seagrass, with a palette of crisp whites and ocean blues. The soft morning light creates a peaceful and inviting atmosphere, embodying a luxurious and serene coastal lifestyle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDECmbpLV1REXdX4aKQXTZO4Z3CI-vX8elD62VAhmEJEsFmgwVja7bFQv6gqIgXIm6oClRD55A17y2fD4fPnP7DZnbMG_LWm1yqRGIIFUOlrNaIasJ-gxnDJzZdjDTMdVa07INK-GYfEv4jCLmp2ok7YycwibBbB5M2K_zX35nrjwXPoatVU4Y4AanVRR62gU8tPxfAfdPxWpUaD0c5GiJrXHdJBFO8iNHyuAttjlIYTXiUdnx-x8XsrgR1RiU6EBLFLr9QZ2oa48de">
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-headline-md">Lagoon Loft</h3>
+<p class="text-on-surface-variant flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                            Bora Bora, French Polynesia
+                        </p>
+<p class="mt-4 text-body-lg font-bold text-primary">KSh 1,850<span class="text-label-sm font-normal text-on-surface-variant">/night</span></p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- About Us Section -->
+<section id="about-us" class="py-stack-lg px-margin-page bg-surface-container-lowest scroll-mt-24">
+<div class="max-w-container-max mx-auto grid gap-stack-lg md:grid-cols-2 md:items-center">
+<div class="space-y-5">
+<span class="text-primary font-bold tracking-widest uppercase text-[12px]">About Us</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Comfortable coastal homes, carefully selected.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                    Shoreline Retreats helps guests find clean, relaxing homes near the sea. Every listing is chosen for location, comfort, and a smooth booking experience.
+                </p>
+<a class="inline-flex items-center gap-2 text-primary font-bold transition-all duration-300 hover:gap-3" href="about-us.html">
+                    Read more about us
+                    <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+                </a>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="rounded-xl bg-surface p-6 shadow-sm border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary text-headline-lg" data-icon="verified">verified</span>
+<h3 class="font-headline-md text-headline-md mt-4">Trusted homes</h3>
+<p class="text-on-surface-variant mt-2">Listings are reviewed before they appear on Shoreline.</p>
+</div>
+<div class="rounded-xl bg-surface p-6 shadow-sm border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary text-headline-lg" data-icon="support_agent">support_agent</span>
+<h3 class="font-headline-md text-headline-md mt-4">Helpful support</h3>
+<p class="text-on-surface-variant mt-2">We guide guests before and during their stay.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Promotional Banner -->
+<section class="py-stack-lg px-margin-page">
+<div class="max-w-container-max mx-auto bg-primary rounded-3xl p-12 relative overflow-hidden flex flex-col md:flex-row items-center gap-stack-lg">
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-20 pointer-events-none">
+<span class="material-symbols-outlined text-[400px] text-on-primary-container" data-icon="waves" style="font-variation-settings: 'wght' 100;">waves</span>
+</div>
+<div class="relative z-10 md:w-3/5 space-y-6">
+<h2 class="text-display-xl font-display-xl text-on-primary leading-tight">Become a Shoreline host and earn while you travel.</h2>
+<p class="text-body-lg text-on-primary-container max-w-xl">
+                        Join our exclusive community of homeowners. We provide premium management, photography, and vetting services to ensure your home is treated with the care it deserves.
+                    </p>
+<div class="flex gap-4">
+<button class="bg-surface text-primary px-8 py-4 rounded-lg font-bold hover:bg-surface-bright transition-colors shadow-lg">List your home</button>
+<button class="border border-on-primary text-on-primary px-8 py-4 rounded-lg font-bold hover:bg-on-primary/10 transition-colors">How it works</button>
+</div>
+</div>
+<div class="md:w-2/5 relative">
+<div class="rounded-2xl overflow-hidden shadow-2xl rotate-3 transform hover:rotate-0 transition-transform duration-500">
+<img class="w-full aspect-[4/5] object-cover" data-alt="A portrait-style shot of a beautifully staged coastal home entryway. A simple console table with ocean-inspired decor, a large mirror reflecting the beach outside, and soft, natural lighting. The image captures the essence of welcoming luxury and the meticulous care taken in hosting, following a bright and airy modern coastal aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNB4oGXGsBxv49Ze3LaXxndHUXnXCJhRlVxCO8AcMc-P99ZhA4mOXEywD6s_2ZIqdD8r6DA5BuXxEvhueYVrF6N8jo_SrQdlfqzznDhSZlMWAp-xfyjyf1KWUXpQ0tLr_59BkVODC_BlFJjTXB_L6CQvZZlMVSx2yWoGdCLcXtEU7JUw14-4_R7v4XPZw8iV1ttJRA8CSU75T0yCSiGXqduXoIFP9y-1oxrlqcipmT6kpRdXfo5f5fIbbGTnjftcuGNNI30BTl5nVF">
+</div>
+</div>
+</div>
+</section>
+
+<!-- Contact Us Section -->
+<section id="contact-us" class="py-stack-lg px-margin-page scroll-mt-24">
+<div class="max-w-container-max mx-auto grid gap-stack-lg md:grid-cols-[1fr_420px]">
+<div class="space-y-5">
+<span class="text-primary font-bold tracking-widest uppercase text-[12px]">Contact Us</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Need help choosing a house?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                    Tell us your preferred location, travel dates, and budget. We will help you find a coastal home that fits your plans.
+                </p>
+<div class="space-y-3 text-on-surface-variant">
+<p class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="call">call</span>
+                        +254 746 462 293
+                    </p>
+<p class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="mail">mail</span>
+                        hello@shoreline.test
+                    </p>
+<p class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+                        Mombasa, Kenya
+                    </p>
+</div>
+</div>
+<form class="bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-6 shadow-sm grid gap-4">
+<input class="rounded-lg border-outline-variant" placeholder="Your name" type="text">
+<input class="rounded-lg border-outline-variant" placeholder="Email address" type="email">
+<textarea class="rounded-lg border-outline-variant min-h-36" placeholder="Message"></textarea>
+<a class="bg-primary text-on-primary rounded-lg px-6 py-3 font-bold text-center" href="contact-us.html">Open Contact Page</a>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="bg-on-background dark:bg-on-surface w-full flex flex-col md:flex-row justify-between items-center px-margin-page py-4 gap-4">
+<div class="flex flex-col items-center md:items-start gap-1">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-surface-container-lowest text-headline-lg" data-icon="waves">waves</span>
+<span class="text-headline-lg font-headline-lg text-surface-container-lowest">Shoreline</span>
+</div>
+<p class="text-surface-variant/80 text-body-md font-body-md max-w-xs text-center md:text-left" style="opacity: 0;">Â© 2024 Shoreline Retreats</p>
+</div>
+<nav class="flex flex-wrap justify-center gap-4">
+<a class="text-surface-variant/80 hover:text-primary-fixed-dim duration-300 text-label-sm font-label-sm transition-opacity hover:opacity-100" href="#">Privacy Policy</a>
+<a class="text-surface-variant/80 hover:text-primary-fixed-dim duration-300 text-label-sm font-label-sm transition-opacity hover:opacity-100" href="#">Terms of Service</a>
+<a class="text-surface-variant/80 hover:text-primary-fixed-dim duration-300 text-label-sm font-label-sm transition-opacity hover:opacity-100" href="#contact-us">Contact Us</a>
+<a class="text-surface-variant/80 hover:text-primary-fixed-dim duration-300 text-label-sm font-label-sm transition-opacity hover:opacity-100" href="#">Careers</a>
+</nav>
+<div class="flex gap-4">
+<button class="h-10 w-10 rounded-full border border-surface-variant/30 flex items-center justify-center text-surface-variant hover:border-primary-fixed-dim hover:text-primary-fixed-dim transition-all">
+<span class="material-symbols-outlined text-sm" data-icon="share">share</span>
+</button>
+<button class="h-10 w-10 rounded-full border border-surface-variant/30 flex items-center justify-center text-surface-variant hover:border-primary-fixed-dim hover:text-primary-fixed-dim transition-all">
+<span class="material-symbols-outlined text-sm" data-icon="language">language</span>
+</button>
+</div>
+</footer>
+<!-- BottomNavBar Component (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center h-20 md:hidden bg-surface/90 dark:bg-surface-container-highest/90 backdrop-blur-xl z-50 rounded-t-xl shadow-lg shadow-primary/5 border-t border-outline-variant/30">
+<a class="flex flex-col items-center justify-center text-primary dark:text-inverse-primary font-bold transition-all duration-300 scale-110" href="#home">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="text-label-sm font-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant/70 hover:bg-primary/5 dark:hover:bg-inverse-primary/5 transition-all duration-300" href="products.html">
+<span class="material-symbols-outlined" data-icon="home_work">home_work</span>
+<span class="text-label-sm font-label-sm">Products</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant/70 hover:bg-primary/5 dark:hover:bg-inverse-primary/5 transition-all duration-300" href="#about-us">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span class="text-label-sm font-label-sm">About</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant/70 hover:bg-primary/5 dark:hover:bg-inverse-primary/5 transition-all duration-300" href="#contact-us">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+<span class="text-label-sm font-label-sm">Contact</span>
+</a>
+</nav>
+<!-- Contextual FAB for Booking/Action (Only on Home) -->
+<button class="fixed bottom-24 right-6 md:bottom-8 md:right-8 h-14 px-6 bg-primary text-on-primary rounded-full shadow-2xl shadow-primary/40 flex items-center gap-2 font-bold z-40 transition-all duration-300 hover:scale-105 active:scale-95">
+<span class="material-symbols-outlined" data-icon="map">map</span>
+<span class="hidden md:inline">View Map</span>
+</button>
+
+
+</body></html>
+
